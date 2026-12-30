@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+
+library=/usr/lib/x86_64-linux-gnu/libdolphinprivate.so.26.08.1
+if [ ! -r "$library" ] || [ "$(readlink -f /usr/lib/x86_64-linux-gnu/libdolphinprivate.so.6)" != "$library" ]; then
+    echo 'RustyFiles 外掛目前只支援 Dolphin 26.08.1。' >&2
+    exit 1
+fi
+
+root=$(CDPATH='' cd -- "$(dirname -- "$0")/.." && pwd)
+export QT_PLUGIN_PATH="$root/build"
+exec /usr/bin/dolphin -plugin rftools "$@"

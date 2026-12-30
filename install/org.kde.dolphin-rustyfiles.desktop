@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Dolphin（RustyFiles 功能）
+Name[zh_TW]=Dolphin（RustyFiles 功能）
+GenericName=File Manager
+GenericName[zh_TW]=檔案管理員
+Comment=Open Dolphin with the RustyFiles feature extension
+Comment[zh_TW]=使用 RustyFiles 功能擴充開啟 Dolphin
+Exec=/home/noahkuo/文件/test/dolphin-rustyfiles/install/dolphin-rustyfiles-wrapper %u
+Icon=org.kde.dolphin
+Terminal=false
+Categories=Qt;KDE;System;FileTools;FileManager;
+MimeType=inode/directory;
+StartupNotify=true
+StartupWMClass=dolphin
+X-KDE-Shortcuts=Meta+Shift+E
